@@ -521,3 +521,20 @@ body:has(#game:not(.hidden)) .topbar{display:none!important}
  .online-pill{font-size:7px!important;padding:3px!important;}
  .table-decor{width:82px!important;}
 }
+
+
+/* V14: Tết animation, balanced table food, quick chat and slogan */
+.swallows{position:absolute!important;inset:0 0 auto!important;height:25%!important;overflow:hidden!important;pointer-events:none!important;z-index:1!important}
+.swallows img{position:absolute;left:-42%;top:8%;width:clamp(115px,24vw,220px);height:auto;opacity:.98;filter:drop-shadow(0 3px 4px #21020a88);animation:swallowGifFlight 18s linear infinite}
+.swallows img:nth-child(2){top:43%;width:clamp(95px,19vw,175px);animation-duration:22s;animation-delay:-7s}
+.swallows img:nth-child(3){top:20%;width:clamp(85px,16vw,150px);animation-duration:25s;animation-delay:-15s}
+@keyframes swallowGifFlight{0%{left:-42%;transform:translateY(8px) scaleX(1)}48%{transform:translateY(-18px) scaleX(1)}50%{left:102%;transform:translateY(-8px) scaleX(1)}51%{transform:translateY(-8px) scaleX(-1)}100%{left:-42%;transform:translateY(8px) scaleX(-1)}}
+.petal{color:#ffd43b!important;text-shadow:0 0 8px #ffb300!important;opacity:.85!important;font-size:14px!important;animation-name:maiPetalFall!important}
+@keyframes maiPetalFall{0%{transform:translate3d(0,-8vh,0) rotate(0);opacity:0}12%{opacity:.9}50%{transform:translate3d(35px,52vh,0) rotate(180deg)}100%{transform:translate3d(-28px,112vh,0) rotate(420deg);opacity:0}}
+.table-decor{width:clamp(78px,18vw,126px)!important;z-index:4!important;top:58%!important}
+.jam-plate{left:5%!important;right:auto!important}.banh-plate{right:5%!important;left:auto!important}
+.tet-slogan{font-family:'Baloo 2',sans-serif;font-weight:900;font-size:clamp(15px,2.4vw,25px);line-height:1.05;color:#fff0a8;text-shadow:0 2px 0 #8d2c17,0 0 12px #ffcb43;letter-spacing:.3px;margin-bottom:2px;white-space:nowrap}
+.tet-slogan b{color:#fff;font-size:1.18em}
+.quick-chat{display:flex;flex-wrap:wrap;gap:5px;margin:6px 0 8px}
+.quick-chat button{border:1px solid #d7a64b;border-radius:14px;background:linear-gradient(#fff1c9,#f3d38c);color:#68172a;font-size:10px;font-weight:800;padding:6px 8px}
+@media(max-width:700px){.table-decor{width:clamp(70px,20vw,100px)!important;top:59%!important}.jam-plate{left:5%!important}.banh-plate{right:5%!important}.tet-slogan{font-size:clamp(13px,3.6vw,18px)}.quick-chat button{font-size:9px;padding:5px 6px}}
